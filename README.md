@@ -1,0 +1,9 @@
+# Pharloom Calculator
+
+The published files of [pharloomcalculator.com](https://pharloomcalculator.com/), an unofficial fan
+site for *Hollow Knight: Silksong*. They are built from a private source, so changes here are
+overwritten: pull requests can't be taken.
+
+A wrong number, an odd translation or a bug? [Open an issue](https://github.com/betorzdev/pharloom-site/issues).
+
+See [LICENSE](LICENSE).
